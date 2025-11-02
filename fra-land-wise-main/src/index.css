@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Forest-inspired color system */
+    --background: 0 0% 100%;
+    --foreground: 150 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 15% 15%;
+
+    /* Forest green primary - strong, trustworthy */
+    --primary: 152 65% 28%;
+    --primary-foreground: 0 0% 98%;
+    --primary-light: 152 55% 45%;
+    --primary-glow: 152 65% 55%;
+
+    /* Earth tone secondary */
+    --secondary: 30 15% 92%;
+    --secondary-foreground: 150 15% 15%;
+
+    --muted: 30 10% 95%;
+    --muted-foreground: 150 8% 45%;
+
+    /* Bright green accent for CTAs */
+    --accent: 142 76% 36%;
+    --accent-foreground: 0 0% 98%;
+    --accent-glow: 142 76% 50%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 30 12% 88%;
+    --input: 30 12% 88%;
+    --ring: 152 65% 28%;
+
+    --radius: 0.75rem;
+
+    /* Gradients for hero sections */
+    --gradient-primary: linear-gradient(135deg, hsl(152 65% 28%) 0%, hsl(152 55% 35%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(142 76% 36%) 0%, hsl(142 76% 50%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(152 65% 28%) 0%, hsl(142 76% 36%) 50%, hsl(152 55% 45%) 100%);
+    
+    /* Shadows for depth */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    --shadow-glow: 0 0 20px hsl(152 65% 28% / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 150 20% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 150 15% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 150 15% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 152 55% 45%;
+    --primary-foreground: 150 20% 8%;
+    --primary-light: 152 65% 55%;
+    --primary-glow: 152 75% 65%;
+
+    --secondary: 150 12% 18%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 150 10% 15%;
+    --muted-foreground: 30 10% 65%;
+
+    --accent: 142 76% 50%;
+    --accent-foreground: 150 20% 8%;
+    --accent-glow: 142 76% 65%;
+
+    --destructive: 0 62.8% 50.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 150 12% 22%;
+    --input: 150 12% 22%;
+    --ring: 152 55% 45%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(152 55% 35%) 0%, hsl(152 65% 45%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(142 76% 40%) 0%, hsl(142 76% 55%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(152 55% 35%) 0%, hsl(142 76% 45%) 50%, hsl(152 65% 50%) 100%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
